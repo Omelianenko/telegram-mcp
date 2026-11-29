@@ -14,6 +14,10 @@ dependencies = [
 ]
 keywords = ["telegram", "mcp", "claude", "claude-code", "telethon"]
 
+[project.urls]
+Homepage = "https://github.com/Omelianenko/telegram-mcp"
+Issues = "https://github.com/Omelianenko/telegram-mcp/issues"
+
 [project.scripts]
 telegram-mcp = "telegram_mcp.cli:main"
 

@@ -31,7 +31,7 @@ There is no edit, delete or forward tool.
 You need [uv](https://docs.astral.sh/uv/) and [Claude Code](https://claude.com/claude-code). You also need a Telegram API ID and hash from <https://my.telegram.org> → *API development tools*. They are free and take one minute.
 
 ```bash
-uv tool install git+https://github.com/OWNER/telegram-mcp
+uv tool install git+https://github.com/Omelianenko/telegram-mcp
 telegram-mcp setup
 ```
 
@@ -84,7 +84,7 @@ If you only want reading, run `claude mcp remove --scope user telegram-send` aft
 ## Development
 
 ```bash
-git clone https://github.com/OWNER/telegram-mcp && cd telegram-mcp
+git clone https://github.com/Omelianenko/telegram-mcp && cd telegram-mcp
 uv tool install --editable .
 ~/.local/share/uv/tools/telegram-mcp/bin/python -m unittest discover -s tests -v
 ```
