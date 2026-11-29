@@ -181,6 +181,8 @@ def cmd_status(args):
             print(f"{name + ':':<19} {line.split(':', 1)[1].strip() if line else 'not registered'}")
     else:
         print("Claude CLI: not on PATH")
+    for name in SERVERS:
+        print(f"Run {name}: {' '.join(_server_command(name))}  (for other MCP clients)")
     path = _settings_path()
     settings = json.loads(path.read_text()) if path.exists() else {}
     hooks = list(_send_hooks(settings))
